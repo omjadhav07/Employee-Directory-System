@@ -1,0 +1,79 @@
+.departments-page{
+  max-width:1100px;
+  margin:0 auto;
+}
+
+.departments-page h2{
+  text-align:center;
+  color:#1e3a8a;
+  margin-bottom:24px;
+}
+
+.dept-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+  gap:20px;
+}
+
+.dept-card{
+  background:#fff;
+  border-radius:16px;
+  padding:24px;
+  box-shadow:0 8px 20px rgba(0,0,0,.06);
+  transition:transform .2s;
+}
+
+.dept-card:hover{
+  transform:translateY(-4px);
+}
+
+.dept-card-icon{
+  font-size:30px;
+  margin-bottom:8px;
+}
+
+.dept-card h3{
+  margin:0 0 4px;
+  color:#1e293b;
+}
+
+.dept-card > p{
+  color:#64748b;
+  font-size:13px;
+  margin:0 0 14px;
+}
+
+.dept-meta{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:14px;
+}
+
+.tag{
+  font-size:12px;
+  padding:4px 10px;
+  border-radius:20px;
+  font-weight:600;
+}
+
+.tag-active{ background:#dcfce7; color:#15803d; }
+.tag-inactive{ background:#fee2e2; color:#b91c1c; }
+
+.dept-members{
+  list-style:none;
+  margin:0;
+  padding:12px 0 0;
+  border-top:1px solid #e2e8f0;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  text-align:left;
+  font-size:13px;
+  color:#334155;
+}
+
+.dept-members .more{
+  color:#94a3b8;
+  font-style:italic;
+}
